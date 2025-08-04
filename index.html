@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HERCEGENCY.AI</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: sans-serif;
+        background: #000;
+        color: white;
+      }
+      .hero {
+        height: 100vh;
+        background: url('hercegency.png') center center / cover no-repeat fixed;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+      }
+      .hero h1 {
+        z-index: 1;
+        font-size: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>HERCEGENCY.AI</h1>
+    </div>
+  </body>
+</html>
